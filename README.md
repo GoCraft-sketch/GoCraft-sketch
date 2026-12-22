@@ -24,11 +24,6 @@
   <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=social" alt="GitHub Followers" />
 </p>
 
-<!-- Replace the URL below with your uploaded illustration (e.g., assets/illustration.png) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/assets/illustration.png" alt="Security Engineer Illustration" width="480" />
-</p>
-
 </div>
 
 ---
