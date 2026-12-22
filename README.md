@@ -1,190 +1,218 @@
-<!-- Text between brain:<section>:start and brain:<section>:end markers is generated from the Brain by scripts/sync_from_brain.py. Edit it there, not here. -->
-<p align="center">
-  <a href="https://valentorassa.com/en"><img src="assets/terminal.svg" alt="valen@vt-security:~$ whoami - Valentín Torassa Colombero" /></a>
-</p>
-<p align="center">
-  <strong>Cybersecurity & Backend Engineer · Cloud Security · Go · Linux · Open Source</strong>
-</p>
-<p align="center">
-  Building secure systems for AI agents and teaching practical technology through VT Security.
-</p>
+<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Anmol Pratap Singh! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
+<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+<p><em>Technical Lead at <a href="#">######
+</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+</em></p>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+[![Twitter Follow](https://img.shields.io/twitter/follow/misteranmol?label=Follow)](https://twitter.com/intent/follow?screen_name=misteranmol)
+[![Linkedin: anmol](https://img.shields.io/badge/-anmol-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anmol-p-singh/)](https://www.linkedin.com/in/anmol098/)
+![GitHub followers](https://img.shields.io/github/followers/anmol098?label=Follow&style=social)
+[![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/)
+![](https://visitor-badge.glitch.me/badge?page_id=anmol098.anmol098)
+![Waka Readme](https://github.com/anmol098/anmol098/workflows/Waka%20Readme/badge.svg)
+<a href="https://trendshift.io/developers/2235" target="_blank"><img src="https://trendshift.io/api/badge/developers/2235" alt="anmol098 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-I am a Cybersecurity and Backend Engineer based in Rosario, Argentina. I build and secure cloud-backed systems, with a particular interest in identity, permissions, observability, and the Linux and networking layers underneath modern abstractions.
+### 📫 Like to meet me?
 
-Alongside my professional work, I create open-source software and practical Spanish-language education through [VT Security](https://www.youtube.com/@vtcibersecurity).
+Pick a slot if you'd like to meet me and chat about anything you are passionate about - but make sure to describe the agenda
 
-I write long-form technical notes at **[vtsecurity.com.ar](https://vtsecurity.com.ar)** - Linux, Git and security, with the diagrams and the exact commands I actually use. I care about work that leaves reviewable evidence: running code, [labs](https://securitylabs.valentorassa.com/), documentation, tests, research, and [talks](https://valentorassa.com/charlas).
+<a href="https://calendly.com/anmol098/30min" target="_blank"><img width="498" alt="meet_link" src="https://user-images.githubusercontent.com/15426564/144297439-f530f383-e73e-41e0-9914-a9b7d3f432e5.png"></a>
 
-I am writing **[No podés defender lo que no entendés](https://valentorassa.com/libro)**, a book in preparation about Linux, systems, and security. The outline and waitlist are available on its page. **[Apuntes](https://vtsecurity.com.ar/apuntes)** is my fortnightly newsletter, and my research publications are collected on **[ORCID](https://orcid.org/0009-0005-7980-4128)**.
+👇 Hit in your console or terminal to connect with me.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+```bash
+npx anmol
+```
+**👆 This command line tool can be found at [npx anmol](https://github.com/anmol098/npx_card)**
 
-<img src="assets/label-up-experience.svg" alt="" height="28" />
+### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
 
-## Current role & focus
+```javascript
+const anmol = {
+  name: "Anmol Pratap Singh",
+  pronouns: ["he", "him"],
+  languages: ["TypeScript", "JavaScript", "Python", "Dart"],
+  askMeAbout: [
+    "web development",
+    "mobile app development",
+    "cloud architecture",
+    "generative AI",
+    "agentic systems",
+    "SaaS products",
+    "system design"
+  ],
 
-<!-- brain:role:start -->
-### Teramot - Cybersecurity Engineer & Software Architect
+  technologies: {
+    frontend: {
+      frameworks: ["React", "Next.js"],
+      styling: ["Tailwind CSS", "Sass", "Bootstrap"],
+      uiLibraries: [
+        "Material UI",
+        "Ant Design",
+        "Chakra UI",
+        "shadcn/ui"
+      ]
+    },
 
-*Nov. 2025-present*
+    backend: {
+      node: ["Node.js", "Express", "NestJS"],
+      python: ["Flask"]
+    },
 
-- Work across technical cybersecurity, AWS architecture and security, compliance, and backend engineering.
-- Lead a team of four across security and backend work.
-- Build Go backend systems and secure AI-agent integrations for controlled access to enterprise data.
-- Translate SOC 2 and ISO/IEC 27001 requirements into verifiable technical implementations and evidence.
-- Focus on OAuth/OIDC, permissions, sensitive-data boundaries, observability, and operational reliability.
+    mobile: {
+      crossPlatform: ["Flutter"]
+    },
 
-**Current focus:** AI-agent authorization, MCP security, detection engineering, cloud identity, and low-level Linux fundamentals.
+    devOps: {
+      tools: ["Docker", "GitHub Actions", "Nginx"],
+      practices: ["CI/CD", "Infrastructure as Code"]
+    },
 
-Previously, I worked as a Cybersecurity & Compliance Analyst at Teramot, a Cybersecurity Analyst at Consulting IT, and a Teaching Assistant for Computer Architecture II at Universidad Abierta Interamericana.
-<!-- brain:role:end -->
+    cloud: {
+      aws: [
+        "EC2",
+        "S3",
+        "RDS",
+        "Lambda",
+        "Fargate",
+        "CloudWatch"
+      ],
+      gcp: [
+        "Compute Engine",
+        "Cloud Run",
+        "Cloud Functions",
+        "Cloud Storage",
+        "Firestore",
+        "BigQuery"
+      ]
+    },
 
-<img src="assets/divider.svg" alt="" width="100%" />
+    databases: {
+      relational: ["PostgreSQL"],
+      nosql: ["MongoDB", "Firebase Realtime DB", "Firestore"],
+      inMemory: ["Redis"]
+    },
 
-<img src="assets/label-up-projects.svg" alt="" height="28" />
+    realtimeAndAPIs: [
+      "REST APIs",
+      "WebSockets",
+      "Socket.IO"
+    ],
 
-## Projects & open source
+    ai: {
+      generativeAI: [
+        "LLM integration",
+        "Prompt engineering",
+        "Vector databases",
+        "AI agents",
+        "Workflow automation"
+      ],
+      architectures: [
+        "agentic architecture",
+        "tool-augmented agents",
+        "multi-agent systems"
+      ],
+      models: ["OpenAI", "Gemini", "Llama"]
+    }
+  },
 
-<!-- brain:projects:start -->
-- **[blackice](https://github.com/ValentinTorassa/blackice)** - A headless macOS application firewall operated through a CLI, built with Esteban Suárez. A Network Extension content filter holds every connection no rule covers until you or an AI agent (fx, Claude Code, Codex, or opencode) approves or denies it, and every change needs Touch ID. Developer ID signed and notarized, shipped as a Homebrew cask and an install script that pins the zip's SHA-256. **[Read the docs →](https://blackice-macos.vercel.app/)**
-- **[Open Security Labs](https://github.com/ValentinTorassa/Open-Security-Labs)** - My flagship open-source education project: practical Spanish-language labs covering Linux, networking, backend engineering, cloud, DevSecOps, AI agents, and cybersecurity. **[Explore the platform →](https://securitylabs.valentorassa.com/)**
-- **[VT-SecretShare](https://github.com/ValentinTorassa/VT-SecretShare)** - Self-hosted, one-time secret sharing with browser-side AES-256-GCM encryption, a Go API, and an atomic burn-after-read in Redis (a single Lua check-and-delete script). **[Try it →](https://secretshare.valentorassa.com/?lang=en)**
-- **[homelab-blueprint](https://github.com/ValentinTorassa/homelab-blueprint)** - How I run a single-server homelab like a small production system, as a sanitized, runnable blueprint: Gatus probes and a heartbeat for every scheduled job, a weekly test that restores every backup into a throwaway scratch, a nightly drift check of installed files against git by blob SHA, and a cold standby in AWS with a guarded, rehearsed takeover.
-- **[AutoConfine](https://github.com/ValentinTorassa/AutoConfine)** - Builds least-privilege seccomp profiles for OCI containers from what the container actually does: an eBPF probe records every syscall from the entrypoint's `execve` on, and AutoConfine turns that trace into a profile that allows only those. Ships as a CLI (`go install`) and a GitHub Action.
-- **[VT-Agent-Firewall](https://github.com/ValentinTorassa/VT-Agent-Firewall)** - A local security gateway between an AI agent and its tools (filesystem, shell, network, MCP): default-deny policy engine, human approval, and an append-only audit log, tested against indirect prompt injection. It is a security lab, not a production sandbox: it enforces policy around the tool call, not at the operating-system boundary.
-- **[pluma](https://github.com/ValentinTorassa/pluma)** - The open-source blog platform behind vtsecurity.com.ar and yaninacolombero.com: per-tenant contracts, isolated deployments, content sanitization, and per-instance validation. Tenant selection happens at build time, so each site ships as its own deployment.
-- **[VT-Lens](https://github.com/ValentinTorassa/VT-Lens)** - A native Rust GUI for understanding local process and network activity, turning a selected slice of evidence into an LLM-ready prompt or Markdown export. It reads `/proc` without root and is an educational instrument, not an EDR or a packet sniffer.
-- **[VT-Ragnaros](https://github.com/ValentinTorassa/VT-Ragnaros)** - A reverse-engineered, from-scratch Linux driver and daemon for the Ragnaros USB control deck: libusb transport, 10 LCD keys, 4 rotary knobs, a touch strip, and YAML profiles. It runs entirely in user space; there is no kernel module.
-- **[VT-Security-Fixes](https://github.com/ValentinTorassa/VT-Security-Fixes)** - DEP-3-formatted security patches for open-source packages that miss standard distribution updates, currently focused on Ubuntu universe CVEs.
-- **[VT-Terminal-Project](https://github.com/ValentinTorassa/VT-Terminal-Project)** - A reproducible macOS and Linux terminal environment with Zsh, Ghostty, modern CLI tools, searchable cheatsheets, and AI-assisted workflows. Its [`ide/`](https://github.com/ValentinTorassa/VT-Terminal-Project/tree/main/ide) folder holds an AI-native Zed setup with MCP integrations, inline assistance, and structured Git review, conflict-resolution, and diff workflows. Versioned [releases](https://github.com/ValentinTorassa/VT-Terminal-Project/releases) since v1.0.0, with a one-line install.
-<!-- brain:projects:end -->
+  architecture: {
+    frontend: ["SPA", "SSR"],
+    backend: ["monolith", "microservices", "serverless"],
+    cloudPatterns: [
+      "event-driven",
+      "agentic systems",
+      "scalable SaaS"
+    ],
+    data: ["relational", "nosql", "in-memory"]
+  },
+currentFocus:"Building scalable AI-first SaaS products with agentic architectures",
+funFact: "Most bugs disappear after a coffee and a clean commit history"
+};
+```
 
-<img src="assets/label-up-contribution.svg" alt="" height="28" />
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
 
-### Contribution highlight
+---
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C520%20hrs%2010%20mins-blue?style=flat)
 
-My merged Podman contribution, **[Add <code>--retry</code> support to <code>manifest push</code> - PR #28637](https://github.com/podman-container-tools/podman/pull/28637)**, added <code>--retry</code> and <code>--retry-delay</code> across the CLI, local and remote clients, REST API, manpages, Swagger documentation, and end-to-end tests.
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%208%20mins-blue?style=flat)
 
-It is a small feature with a production lesson behind it: reliable infrastructure requires explicit behavior for temporary network and registry failures.
+![Profile Views](http://img.shields.io/badge/Profile%20Views-235-blue?style=flat)
 
-<img src="assets/divider.svg" alt="" width="100%" />
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-712.03%20million%20lines%20of%20code-blue?style=flat)
 
-<img src="assets/label-up-stack.svg" alt="" height="28" />
+**🐱 My GitHub Data** 
 
-## Technical toolkit
+> 📦 400.6 kB Used in GitHub's Storage 
+ > 
+> 🏆 5,175 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 28 Public Repositories 
+ > 
+> 🔑 34 Private Repositories 
+ > 
+**I'm an Early 🐤** 
 
-These are the technologies I use across secure backend systems, cloud infrastructure, identity, observability, and systems engineering.
+```text
+🌞 Morning                66114 commits       ████████░░░░░░░░░░░░░░░░░   33.74 % 
+🌆 Daytime                56249 commits       ███████░░░░░░░░░░░░░░░░░░   28.71 % 
+🌃 Evening                50060 commits       ██████░░░░░░░░░░░░░░░░░░░   25.55 % 
+🌙 Night                  23515 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+```
+📅 **I'm Most Productive on Saturday** 
 
-<p><b>Backend and data</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=go,py,rust,cs,dotnet,ts,react,postgres&theme=dark&perline=10" alt="go, py, rust, cs, dotnet, ts, react, postgres" />
-</p>
-<p>
-  <img src="assets/tags-backend.svg" alt="" />
-</p>
+```text
+Monday                   19778 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Tuesday                  34233 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+Wednesday                29802 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+Thursday                 21692 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
+Friday                   21797 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+Saturday                 36004 commits       █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Sunday                   32632 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
+```
 
-<p><b>Cloud and operations</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions&theme=dark&perline=10" alt="aws, terraform, docker, githubactions" />
-</p>
-<p>
-  <img src="assets/tags-cloud.svg" alt="" />
-</p>
 
-<p><b>Security and compliance</b></p>
-<p>
-  <img src="assets/tags-security.svg" alt="" />
-</p>
+📊 **This Week I Spent My Time On** 
 
-<p><b>Linux, containers, and networking</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,bash,git,github&theme=dark&perline=10" alt="linux, debian, ubuntu, bash, git, github" />
-</p>
-<p>
-  <img src="assets/tags-linux.svg" alt="" />
-</p>
+```text
+🕑︎ Time Zone: Asia/Dubai
 
-<img src="assets/divider.svg" alt="" width="100%" />
+💬 Programming Languages: 
+No Activity Tracked This Week
 
-<img src="assets/label-up-education.svg" alt="" height="28" />
+🔥 Editors: 
+No Activity Tracked This Week
 
-## Education & certifications
+💻 Operating System: 
+No Activity Tracked This Week
+```
 
-<!-- brain:education:start -->
-- **Information Systems Engineering**, Universidad Abierta Interamericana - completed Dec. 2026
-- **Information Systems Analyst**, Universidad Abierta Interamericana - completed Dec. 2024
-- **Teaching module for university teaching assistants**, Universidad Abierta Interamericana - module certificate, 2026
-- **CompTIA Security+ (SY0-701)** - issued Feb. 2026, valid through Feb. 2029
-- **AWS Certified Cloud Practitioner (CLF-C02)** - issued Jul. 2025, valid through Jul. 2028
-- **Linux Foundation Certified IT Associate (LFCA)** - issued Apr. 2026, valid through Apr. 2028
-- **Huawei Certified ICT Associate, Datacom (HCIA-Datacom)**
-<!-- brain:education:end -->
+🤖 **AI Coding This Week** 
 
-<img src="assets/divider.svg" alt="" width="100%" />
+```text
+No AI Coding Activity Tracked This Week
+```
 
-<img src="assets/label-up-talks.svg" alt="" height="28" />
+**I Mostly Code in JavaScript** 
 
-## Teaching, speaking & research
+```text
+JavaScript               34 repos            █████████░░░░░░░░░░░░░░░░   36.56 % 
+TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
+Rich Text Format         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+```
 
-[VT Security](https://www.youtube.com/@vtcibersecurity) is my Spanish-language education and community platform for practical cybersecurity, Linux, networking, software engineering, and systems fundamentals. Open Security Labs is its flagship public software project.
 
-I am writing my first book, ***No podés defender lo que no entendés*** (in Spanish): a path into cybersecurity that starts by understanding Linux, from the command line down to the kernel and up through containers, the cloud and AI agents, with Open Security Labs labs for its chapters. **[Join the waitlist →](https://vtsecurity.com.ar/libro?ref=github)**
 
-<!-- brain:community:start -->
-I am an **AWS Community Builder**, in my first year in the programme.
 
-I received the [IBM Contributor 2026](https://www.credly.com/badges/a61f7b8b-0490-4132-aa1e-d779dcfb9238/public_url) badge through the IBM Rising Champions program.
-<!-- brain:community:end -->
+ Last Updated on 22/12/2026 07:52:07 UTC
+<!--END_SECTION:waka-->
 
-<!-- brain:talks:start -->
-### Past talks and research
+**These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
 
-- **[ROS:SEC 2026, OWASP Rosario](https://valentorassa.com/charlas/rossec-2026), Nov. 6, 2026:** talk, *Dónde se rompe OAuth cuando llama un agente*. [Slides](https://valentorassa.com/charlas/rossec-2026/slides).
-- **[JCC XXIV 2026, FCEIA, UNR](https://valentorassa.com/charlas/jcc-2026), Oct. 21, 2026:** invited talk, *El problema no es el prompt: seguridad real en aplicaciones con IA*. [Slides](https://valentorassa.com/charlas/jcc-2026/slides).
-- **Ekoparty 2026, Buenos Aires, Oct. 7-9, 2026:** five talks: *Prompt injection en agentes con tools* (AI Resilience Hub), *Dónde se rompe OAuth cuando el que llama es un agente* (OWASP Village), *Cuando el webhook llega dos veces* (CyberFinance), *Logs bajo fuego* (BlueSpace) and *GitOps: cuando la fuente de verdad también es el riesgo* (DevSecOps Space)
-- **CACIC 2026, UTN FRCU, Oct. 6, 2026:** presented two accepted papers virtually, on Podman/FOSS contribution and on Ubuntu universe SRU work
-- **Hacking Day 2026, Paraná, Oct. 2, 2026:** *Firewall para agentes de IA: prompt injection en vivo* (main stage, 45 min)
-- **Joven Argentina (FNGA), Rosario, Sep. 28, 2026:** cybersecurity talk and exchange for a programme of young leaders
-- **UAI Rosario, guest lecture, Sep. 25, 2026:** *Sistemas operativos Linux*
-- **Webinar UAI, Tecnología Informática, Aug. 19, 2026:** *Orquestación, workers y arquitectura moderna: cómo diseñar sistemas que escalan*
-- **[DebConf26](https://debconf26.debconf.org/talks/75-abstraction-leaks-why-understanding-linux-internals-still-matters/), July 24, 2026:** *Abstraction Leaks: Why Understanding Linux Internals Still Matters*
-- **[Vincular Inteligente 2026](https://vincular-inteligente-2026.vercel.app/), May 22, 2026:** *Seguridad con IA: monitoreo inteligente y respuesta temprana*
-- **CyberSecTuc Meetup #3, May 2026:** *La realidad de un Ingeniero en Ciberseguridad*
-- **WICC 2026:** [*Go como lenguaje de diseño: reducción de complejidad accidental en sistemas concurrentes*](https://sedici.unlp.edu.ar/handle/10915/195946)
-- **CACIC 2025:** [*Uso ético de los agentes de inteligencia artificial en el ámbito de la investigación académica*](https://sedici.unlp.edu.ar/handle/10915/191296)
-- **CACIC 2024:** *Expositor Distinguido en Seguridad Informática* for [reverse-shell research](https://sedici.unlp.edu.ar/handle/10915/176994)
-- **SACS / 53 JAIIO 2024:** *Mejor Exposición* for [botnet taxonomy research](https://revistas.unlp.edu.ar/JAIIO/article/view/17896)
-- **JAIIO 2024:** co-author of [research on monoliths and microservices](https://revistas.unlp.edu.ar/JAIIO/article/view/17984)
-- **WICC 2025:** *Dockerización de servidores SCADA: ciberseguridad industrial*
-- **WICC 2024:** *Seguridad en redes wifi: estrategias de detección y expulsión de intrusos*
-<!-- brain:talks:end -->
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-<p align="center"><img src="assets/label-up-contact.svg" alt="" height="28" /></p>
-<h2 align="center">Find me online</h2>
-
-<p align="center">
-  <a href="https://valentorassa.com/"><img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=firefoxbrowser&logoColor=A3A3A3&labelColor=121212" alt="Portfolio" /></a>
-  <a href="https://vtsecurity.com.ar"><img src="https://img.shields.io/badge/Blog-121212?style=for-the-badge&logo=rss&logoColor=A3A3A3&labelColor=121212" alt="Blog" /></a>
-  <a href="https://github.com/ValentinTorassa"><img src="https://img.shields.io/badge/GitHub-121212?style=for-the-badge&logo=github&logoColor=A3A3A3&labelColor=121212" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/valetorassa/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin-white&labelColor=121212" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@vtcibersecurity"><img src="https://img.shields.io/badge/YouTube-121212?style=for-the-badge&logo=youtube&logoColor=A3A3A3&labelColor=121212" alt="YouTube" /></a>
-  <a href="https://www.tiktok.com/@vtsecurity"><img src="https://img.shields.io/badge/TikTok-121212?style=for-the-badge&logo=tiktok&logoColor=A3A3A3&labelColor=121212" alt="TikTok" /></a>
-  <a href="https://www.instagram.com/vtsecurity/"><img src="https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=A3A3A3&labelColor=121212" alt="Instagram" /></a>
-  <a href="https://x.com/ValenSecurity"><img src="https://img.shields.io/badge/X-121212?style=for-the-badge&logo=x&logoColor=A3A3A3&labelColor=121212" alt="X" /></a>
-  <a href="https://bsky.app/profile/vtsecurity.bsky.social"><img src="https://img.shields.io/badge/Bluesky-121212?style=for-the-badge&logo=bluesky&logoColor=A3A3A3&labelColor=121212" alt="Bluesky" /></a>
-  <a href="https://www.threads.com/@vt_security_"><img src="https://img.shields.io/badge/Threads-121212?style=for-the-badge&logo=threads&logoColor=A3A3A3&labelColor=121212" alt="Threads" /></a>
-  <a href="https://www.facebook.com/vtsecurity"><img src="https://img.shields.io/badge/Facebook-121212?style=for-the-badge&logo=facebook&logoColor=A3A3A3&labelColor=121212" alt="Facebook" /></a>
-  <a href="https://discord.com/invite/z6cr5JF6bJ"><img src="https://img.shields.io/badge/Discord-121212?style=for-the-badge&logo=discord&logoColor=A3A3A3&labelColor=121212" alt="Discord" /></a>
-  <a href="mailto:valentin.torassa.colombero@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=A3A3A3&labelColor=121212" alt="Email" /></a>
-</p>
-
-<p align="center">
-  Rosario, Argentina · UTC-3
-</p>
-<p align="center">
-  <img src="assets/footer.svg" alt="exit - logout" />
-</p>
+NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
