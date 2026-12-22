@@ -1,218 +1,154 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Anmol Pratap Singh! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-<p><em>Technical Lead at <a href="#">######
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+# 🐹 Go Craft | Go Security Engineer
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/misteranmol?label=Follow)](https://twitter.com/intent/follow?screen_name=misteranmol)
-[![Linkedin: anmol](https://img.shields.io/badge/-anmol-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anmol-p-singh/)](https://www.linkedin.com/in/anmol098/)
-![GitHub followers](https://img.shields.io/github/followers/anmol098?label=Follow&style=social)
-[![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/)
-![](https://visitor-badge.glitch.me/badge?page_id=anmol098.anmol098)
-![Waka Readme](https://github.com/anmol098/anmol098/workflows/Waka%20Readme/badge.svg)
-<a href="https://trendshift.io/developers/2235" target="_blank"><img src="https://trendshift.io/api/badge/developers/2235" alt="anmol098 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=650&lines=Go+Security+Engineer;Cybersecurity+%26+Security+Tooling;Building+Open-Source+Security+Tools;Linux+%7C+Go+%7C+Bash" alt="Typing SVG" />
+</p>
 
-### 📫 Like to meet me?
+<p align="center">
+  <b>Understand Systems. Discover Weaknesses. Build Secure Solutions.</b>
+</p>
 
-Pick a slot if you'd like to meet me and chat about anything you are passionate about - but make sure to describe the agenda
-
-<a href="https://calendly.com/anmol098/30min" target="_blank"><img width="498" alt="meet_link" src="https://user-images.githubusercontent.com/15426564/144297439-f530f383-e73e-41e0-9914-a9b7d3f432e5.png"></a>
-
-👇 Hit in your console or terminal to connect with me.
-
-```bash
-npx anmol
-```
-**👆 This command line tool can be found at [npx anmol](https://github.com/anmol098/npx_card)**
-
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
-
-```javascript
-const anmol = {
-  name: "Anmol Pratap Singh",
-  pronouns: ["he", "him"],
-  languages: ["TypeScript", "JavaScript", "Python", "Dart"],
-  askMeAbout: [
-    "web development",
-    "mobile app development",
-    "cloud architecture",
-    "generative AI",
-    "agentic systems",
-    "SaaS products",
-    "system design"
-  ],
-
-  technologies: {
-    frontend: {
-      frameworks: ["React", "Next.js"],
-      styling: ["Tailwind CSS", "Sass", "Bootstrap"],
-      uiLibraries: [
-        "Material UI",
-        "Ant Design",
-        "Chakra UI",
-        "shadcn/ui"
-      ]
-    },
-
-    backend: {
-      node: ["Node.js", "Express", "NestJS"],
-      python: ["Flask"]
-    },
-
-    mobile: {
-      crossPlatform: ["Flutter"]
-    },
-
-    devOps: {
-      tools: ["Docker", "GitHub Actions", "Nginx"],
-      practices: ["CI/CD", "Infrastructure as Code"]
-    },
-
-    cloud: {
-      aws: [
-        "EC2",
-        "S3",
-        "RDS",
-        "Lambda",
-        "Fargate",
-        "CloudWatch"
-      ],
-      gcp: [
-        "Compute Engine",
-        "Cloud Run",
-        "Cloud Functions",
-        "Cloud Storage",
-        "Firestore",
-        "BigQuery"
-      ]
-    },
-
-    databases: {
-      relational: ["PostgreSQL"],
-      nosql: ["MongoDB", "Firebase Realtime DB", "Firestore"],
-      inMemory: ["Redis"]
-    },
-
-    realtimeAndAPIs: [
-      "REST APIs",
-      "WebSockets",
-      "Socket.IO"
-    ],
-
-    ai: {
-      generativeAI: [
-        "LLM integration",
-        "Prompt engineering",
-        "Vector databases",
-        "AI agents",
-        "Workflow automation"
-      ],
-      architectures: [
-        "agentic architecture",
-        "tool-augmented agents",
-        "multi-agent systems"
-      ],
-      models: ["OpenAI", "Gemini", "Llama"]
-    }
-  },
-
-  architecture: {
-    frontend: ["SPA", "SSR"],
-    backend: ["monolith", "microservices", "serverless"],
-    cloudPatterns: [
-      "event-driven",
-      "agentic systems",
-      "scalable SaaS"
-    ],
-    data: ["relational", "nosql", "in-memory"]
-  },
-currentFocus:"Building scalable AI-first SaaS products with agentic architectures",
-funFact: "Most bugs disappear after a coffee and a clean commit history"
-};
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Go%20Craft-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Primary%20Language-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20Source-Community-green?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+</p>
 
 ---
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C520%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%208%20mins-blue?style=flat)
+## 👨‍💻 About Me
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-235-blue?style=flat)
+I'm **Go Craft**, a cybersecurity enthusiast and security-focused software developer interested in building practical security tools and understanding how systems work.
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-712.03%20million%20lines%20of%20code-blue?style=flat)
+My interests combine software development, cybersecurity, Linux, networking, and open-source technologies.
 
-**🐱 My GitHub Data** 
+I believe in understanding the technology behind security tools, not just using them.
 
-> 📦 400.6 kB Used in GitHub's Storage 
- > 
-> 🏆 5,175 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 28 Public Repositories 
- > 
-> 🔑 34 Private Repositories 
- > 
-**I'm an Early 🐤** 
+- 🐹 Developing security-focused applications with Go.
+- 🔐 Exploring penetration testing and vulnerability research.
+- 🐧 Working with Linux and open-source environments.
+- ⚙️ Building automation tools with Go and Bash.
+- 🌐 Exploring networking and cloud technologies.
+- 🔍 Learning how systems, protocols, and security mechanisms work.
 
-```text
-🌞 Morning                66114 commits       ████████░░░░░░░░░░░░░░░░░   33.74 % 
-🌆 Daytime                56249 commits       ███████░░░░░░░░░░░░░░░░░░   28.71 % 
-🌃 Evening                50060 commits       ██████░░░░░░░░░░░░░░░░░░░   25.55 % 
-🌙 Night                  23515 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
-```
-📅 **I'm Most Productive on Saturday** 
+## 🛡️ Cybersecurity Focus
 
-```text
-Monday                   19778 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
-Tuesday                  34233 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-Wednesday                29802 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
-Thursday                 21692 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Friday                   21797 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
-Saturday                 36004 commits       █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
-Sunday                   32632 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
-```
+| Area | Interests |
+|---|---|
+| Security Engineering | Security-focused software development |
+| Penetration Testing | Ethical hacking and security testing |
+| Vulnerability Research | Understanding and analyzing vulnerabilities |
+| Security Automation | Automating security workflows |
+| Network Security | Network protocols and traffic analysis |
+| Application Security | Secure coding and application testing |
+| Linux Security | Linux environments and system security |
 
+## 🧰 Technology Stack
 
-📊 **This Week I Spent My Time On** 
+### Programming Languages
 
-```text
-🕑︎ Time Zone: Asia/Dubai
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
 
-💬 Programming Languages: 
-No Activity Tracked This Week
+### Tools & Technologies
 
-🔥 Editors: 
-No Activity Tracked This Week
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white" />
+</p>
 
-💻 Operating System: 
-No Activity Tracked This Week
-```
+## 🐹 Go Ecosystem
 
-🤖 **AI Coding This Week** 
+I'm particularly interested in using Go to develop efficient, portable, and cross-platform security applications.
 
-```text
-No AI Coding Activity Tracked This Week
-```
+Areas I'm exploring:
 
-**I Mostly Code in JavaScript** 
+- CLI Security Tools
+- Password Security Utilities
+- Network Security Tools
+- File Integrity Tools
+- Security Automation
+- Cross-Platform Applications
+- Secure Backend Development
 
-```text
-JavaScript               34 repos            █████████░░░░░░░░░░░░░░░░   36.56 % 
-TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
-Rich Text Format         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-```
+## 🚀 Current Focus
 
+- Improving my Go development skills.
+- Building practical cybersecurity projects.
+- Exploring security libraries and Go internals.
+- Learning penetration testing methodologies.
+- Developing cross-platform open-source software.
+- Exploring cloud security and network security.
 
+## 📂 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-00ADD8?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
- Last Updated on 22/12/2026 07:52:07 UTC
-<!--END_SECTION:waka-->
+*Explore my repositories to discover my development work and security-related projects.*
 
-**These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
+## 📊 GitHub Statistics
 
-NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+## 🌍 Open Source
+
+I believe open-source software is essential for transparency, collaboration, and technological freedom.
+
+I'm interested in contributing to projects related to:
+
+- Go Development
+- Cybersecurity
+- Linux
+- Privacy & Security
+- Developer Tools
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Building with Go. Thinking about Security. Contributing to Open Source.</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
