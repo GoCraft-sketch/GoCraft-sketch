@@ -72,10 +72,10 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 ## 🚀 Featured Projects
 
-<!-- استبدل هذه القائمة بمشاريعك الحقيقية مع روابطها -->
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — وصف قصير للمشروع: أداة CLI مكتوبة بـ Go لفحص الشبكات.
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — وصف قصير للمشروع: مدقق أمان كلمات المرور.
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — وصف قصير للمشروع: أداة لأتمتة مهام الأمان على Linux.
+<!-- Replace this list with your real projects and links -->
+- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: A Go-based CLI tool for network reconnaissance.
+- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: Password security auditor and strength analyzer.
+- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: Linux security automation utility.
 
 ---
 
@@ -95,7 +95,7 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 ## 📫 Connect With Me
 
 <p align="center">
-  <!-- استبدل الروابط بروابطك الحقيقية -->
+  <!-- Replace with your real profile links -->
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://twitter.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
@@ -106,13 +106,4 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 <div align="center">
   <sub>⚡ <b>Stay curious. Break things ethically. Build them stronger.</b></sub>
-</div>- File Integrity
-- Security Automation
-- Cross-Platform Applications
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
+</div>
