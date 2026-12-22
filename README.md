@@ -24,6 +24,11 @@
   <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=social" alt="GitHub Followers" />
 </p>
 
+<!-- Replace the URL below with your uploaded illustration (e.g., assets/illustration.png) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/assets/illustration.png" alt="Security Engineer Illustration" width="480" />
+</p>
+
 </div>
 
 ---
@@ -41,18 +46,32 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 ---
 
-## 🧰 Technology Stack
+## 🛠️ Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,bash,python,js,html,css,linux,fedora,windows,git,github,docker,vim,neovim" />
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,go,rust,ruby,nodejs,bash,js" />
 </p>
 
+---
+
+## 🔧 Tools & Technologies
+
+### 🐧 Linux & Systems
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,git,github,vim" />
+</p>
+
+### 🐳 Containers & Infrastructure
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,nginx,terraform,ansible" />
+</p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis" />
 </p>
 
 ---
@@ -70,15 +89,6 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- Replace this list with your real projects and links -->
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: A Go-based CLI tool for network reconnaissance.
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: Password security auditor and strength analyzer.
-- **[Project Name](https://github.com/YOUR_USERNAME/repo-name)** — Short description: Linux security automation utility.
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -88,18 +98,6 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <!-- Replace with your real profile links -->
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://YOUR_WEBSITE.com"><img src="https://img.shields.io/badge/Website-00ADD8?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
 </p>
 
 ---
