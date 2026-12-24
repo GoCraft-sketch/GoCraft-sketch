@@ -97,6 +97,13 @@ I'm **Go Craft**, a security-focused software developer dedicated to building pr
 
 ---
 
+## 🔐 Security
+
+- Account and repository security settings, verification status, and the manual-review checklist are documented in [`SECURITY.md`](https://github.com/GoCraft-sketch/GoCraft-sketch/blob/main/SECURITY.md).
+- Report vulnerabilities privately through GitHub Security Advisories; Private Vulnerability Reporting is enabled on both repositories.
+
+---
+
 <div align="center">
   <sub>⚡ <b>Stay curious. Break things ethically. Build them stronger.</b></sub>
 </div>
