@@ -2,7 +2,7 @@
 
 # 🐹 GO CRAFT
 
-### GO SECURITY ENGINEER | CYBERSECURITY | OPEN SOURCE
+### CYBERSECURITY | GO DEVELOPMENT | OPEN SOURCE
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=750&lines=Engineering+Security+with+Go.;Building+Security+Tools.;Understanding+Systems." alt="Typing SVG" />
@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ENGINEERING-Security%20Focused-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCUS-Cybersecurity-111827?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LANGUAGE-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/OS-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/OPEN%20SOURCE-Contributor-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-GitHub-181717?style=for-the-badge&logo=github" />
 </p>
 
 <p align="center">
@@ -30,80 +30,81 @@
 
 ## 👨‍💻 About Me
 
-I'm **Go Craft**, a security-focused software developer dedicated to building practical, high-performance cybersecurity tools using Go. I believe in understanding systems at a low level to discover weaknesses and engineer resilient defenses.
+I'm **Go Craft**, a cybersecurity-focused software developer interested in building practical security tools and understanding how systems work.
 
-- 🐹 **Go Security Tooling** — Building fast, concurrent CLI tools.
-- 🔐 **Cybersecurity & Security Engineering** — Secure design & threat modeling.
-- 🐧 **Linux & Bash** — Automation, hardening, and system-level scripting.
-- 🌐 **Network Security** — Packet analysis, scanners, and protocol research.
-- 🔍 **Vulnerability Research** — Responsible disclosure and secure coding.
-- 🌍 **Open Source Development** — Collaborative and community-driven projects.
+My focus combines software development, security engineering, Linux, and network security, with **Go** as my primary development language.
 
----
-
-## 🛠️ Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,go,rust,ruby,nodejs,bash,js" />
-</p>
+- 🐹 **Go Development** — Building practical tools and concurrent applications.
+- 🔐 **Cybersecurity** — Security engineering, penetration testing, and vulnerability assessment.
+- 🐧 **Linux & Bash** — System administration, automation, and hardening.
+- 🌐 **Network Security** — Network analysis, scanning, and protocol research.
+- 🔍 **Security Research** — Understanding vulnerabilities and secure coding.
+- 🌍 **Open Source** — Building and contributing to open-source projects.
 
 ---
 
-## 🔧 Tools & Technologies
-
-### 🐧 Linux & Systems
+## 🛠️ Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,git,github,vim" />
-</p>
-
-### 🐳 Containers & Infrastructure
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,nginx,terraform,ansible" />
-</p>
-
-### 🗄️ Databases
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis" />
+  <img src="https://skillicons.dev/icons?i=go,bash,python,js,html,css" alt="Languages and technologies" />
 </p>
 
 ---
 
-## 🐹 Go Security Ecosystem
+## 🔧 Tools & Environment
 
-> Building focused, modular tools for real-world security challenges.
+### 🐧 Linux & Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,git,github,vim,vscode" alt="Linux and development tools" />
+</p>
+
+### 🌐 Web & Infrastructure
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nginx,docker" alt="Web and infrastructure technologies" />
+</p>
+
+---
+
+## 🐹 Go Security Projects
+
+> Building focused, modular tools for practical security challenges.
 
 | Category | Focus Area | Status |
-| :--- | :--- | :---: |
-| **CLI Security Tools** | Fast, concurrent command-line utilities written in Go | 🚧 In Progress |
-| **Password Security** | Hashing, strength analysis, and credential auditing | 🔨 Building |
-| **Network Security** | Port scanning, packet inspection, and recon tooling | 🧪 R&D |
-| **Cryptography** | Secure implementations and crypto utilities | 📚 Research |
+|:---|:---|:---:|
+| **Security Tools** | Command-line security utilities in Go | 🚧 In Progress |
+| **Password Security** | Password analysis and credential security | 🔨 Building |
+| **Network Security** | Network scanning and protocol research | 🧪 Research |
+| **Security Automation** | Linux automation and system hardening | 📚 Exploring |
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GoCraft-sketch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GoCraft-sketch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoCraft-sketch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GoCraft-sketch&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=GoCraft-sketch&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
 
 ## 🔐 Security
 
-- Account and repository security settings, verification status, and the manual-review checklist are documented in [`SECURITY.md`](https://github.com/GoCraft-sketch/GoCraft-sketch/blob/main/SECURITY.md).
-- Report vulnerabilities privately through GitHub Security Advisories; Private Vulnerability Reporting is enabled on both repositories.
+I prioritize secure development practices and responsible vulnerability disclosure.
+
+- Repository security policies and vulnerability reporting instructions are documented in [`SECURITY.md`](https://github.com/GoCraft-sketch/GoCraft-sketch/blob/main/SECURITY.md).
+- Security configurations are reviewed and improved continuously.
+- Vulnerabilities should be reported responsibly through the repository's supported private reporting channel.
 
 ---
 
 <div align="center">
+
   <sub>⚡ <b>Stay curious. Break things ethically. Build them stronger.</b></sub>
+
 </div>
