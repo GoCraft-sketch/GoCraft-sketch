@@ -8,6 +8,7 @@ This document records the security configuration of the **GoCraft-sketch** GitHu
 
 - Please do not report security issues in public issues, discussions, or pull requests.
 - Use GitHub **Private Vulnerability Reporting** (**Security → Report a vulnerability**) on either public repository; it is enabled on both.
+- Each repository also has its own `SECURITY.md` with scope and supported versions: [`2-Password/SECURITY.md`](https://github.com/GoCraft-sketch/2-Password/blob/main/SECURITY.md) and this file for the profile repository.
 - Include the affected repository/version/commit, the impact, and reproduction steps. Never include real passwords, passphrases, tokens, private keys, or personal data.
 - Both repositories are maintained by the account owner only; reports are reviewed on a best-effort basis. No bug bounty or paid support is offered.
 
@@ -73,17 +74,19 @@ Both public repositories share the same baseline:
 | Actions permissions | enabled; allowed actions: all; SHA pinning not required; default workflow token permissions: read; workflows cannot approve pull request reviews |
 | GitHub Pages | built with GitHub Actions; HTTPS enforced; no custom domain; `github-pages` environment restricted by branch policy (deployments from `main` only) |
 | Releases / tags | `v1.2.0` |
+| Security policy | `SECURITY.md` in the repository root |
 | Open alerts (CodeQL / Dependabot / secret scanning) | 0 / 0 / 0 |
 | Open pull requests / issues | 0 / 0 |
-| Branches | `main` and the pre-existing unmerged branch `fix/ci-macos-opt-in-winget-sync` (kept intentionally) |
+| Branches | `main` only (the merged `fix/ci-macos-opt-in-winget-sync` branch was deleted after PR #6) |
 
 ### `GoCraft-sketch/GoCraft-sketch`
 
 | Control | Status |
 | --- | --- |
-| Branches | `main` only |
+| Branches | `main` only (the redundant `GoCraft-sketch-patch-1` branch was deleted) |
 | Workflows / environments | none |
 | CodeQL | not applicable (documentation-only repository) |
+| Security policy | `SECURITY.md` in the repository root (this file) |
 | Open alerts (Dependabot / secret scanning) | 0 / 0 |
 | Open pull requests / issues | 0 / 0 |
 
