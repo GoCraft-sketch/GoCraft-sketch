@@ -5,7 +5,9 @@
 ### CYBERSECURITY | GO DEVELOPMENT | OPEN SOURCE
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=750&lines=Engineering+Security+with+Go.;Building+Security+Tools.;Understanding+Systems." alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Engineering%20Security%20with%20Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Engineering Security with Go" />
+  <img src="https://img.shields.io/badge/Building%20Security%20Tools-111827?style=flat-square" alt="Building Security Tools" />
+  <img src="https://img.shields.io/badge/Understanding%20Systems-1F2937?style=flat-square" alt="Understanding Systems" />
 </p>
 
 <p align="center">
@@ -83,8 +85,8 @@ My focus combines software development, security engineering, Linux, and network
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GoCraft-sketch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoCraft-sketch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GoCraft-sketch&theme=tokyonight" alt="GitHub Statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GoCraft-sketch&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
